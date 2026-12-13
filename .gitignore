@@ -1,0 +1,17 @@
+# Generated build outputs at the workspace root
+/build/
+/install/
+/log/
+
+# Python generated files and local environment
+__pycache__/
+*.py[cod]
+.venv/
+.env
+
+# Experiment data, if generated later
+/bags/
+/data/
+*.db3
+*.mcap
+*.ulg
