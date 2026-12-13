@@ -10,3 +10,5 @@ Goals:
 - Recognize URDF and SDF model descriptions.
 
 The hover calculation is a static illustration, not a flight dynamics model.
+ I can also stage and commit changes in VS Code.
+ 
