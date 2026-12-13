@@ -1,6 +1,6 @@
 vehicle:
   name: quad_demo
-  mass_kg: 1.2
+  mass_kg: 1.8
   rotor_count: 4
 
 gravity_m_s2: 9.80665
